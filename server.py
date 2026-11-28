@@ -29,3 +29,6 @@ def read_settings():
 
 from discovery import install
 install(app,core)
+
+from appsettings import install as install_admin_settings
+install_admin_settings(app,core)
