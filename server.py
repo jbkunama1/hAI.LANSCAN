@@ -32,3 +32,6 @@ install(app,core)
 
 from appsettings import install as install_admin_settings
 install_admin_settings(app,core)
+
+from admin_ui import install as install_admin_ui
+install_admin_ui(app,core)
